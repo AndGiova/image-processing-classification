@@ -5,7 +5,7 @@ This repository contains Python implementations of core **Mathematical Morpholog
 All algorithms are implemented in Python using **OpenCV** (`cv2`) and **NumPy** (with `matplotlib` used for visual inspection where specified).
 
 ---
-01_morphological_operators/ (Exercises 02a–09a)
+1. 01_morphological_operators/ (Exercises 02a–09a)
 Implements elementary and composite morphological operations on grayscale and binary PGM images, along with verification scripts for fundamental lattice and filter properties:
 
 Basic Operations & Comparisons: Thresholding (exercise_02a_thresh.py), pixelwise image equality comparison (exercise_02b_compare.py), supremum/maximum (exercise_02c_sup.py), infimum/minimum (exercise_02c_inf.py), and direct vs. separable dilation operation counts (exercise_02d.py).
@@ -38,5 +38,6 @@ Seeded Region Growing (exercise_S1b.py): Implements iterative region growing fro
 
 Includes: Sample parameter file (input_01.txt), test images (hitchcock.png, immed_gray_inv.pgm), and a dedicated README.txt.
 
-
+👤 Author
+Andrea Giovanelli
 
